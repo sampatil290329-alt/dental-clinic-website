@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-CLINIC-DOMAIN.example with the real canonical domain before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/about</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/doctors</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/gallery</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/contact</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/appointment</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/faq</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/blog</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/dental-checkup</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/teeth-cleaning</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/teeth-whitening</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/root-canal</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/dental-implants</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/braces</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/clear-aligners</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/tooth-extraction</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/wisdom-tooth-removal</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/crowns-bridges</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/dental-fillings</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/dentures</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/pediatric-dentistry</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/gum-treatment</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/cosmetic-dentistry</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/treatments/smile-designing</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/blog/daily-oral-care</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/blog/understanding-tooth-sensitivity</loc></url>
+  <url><loc>https://YOUR-CLINIC-DOMAIN.example/blog/childrens-dental-habits</loc></url>
+</urlset>

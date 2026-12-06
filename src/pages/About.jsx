@@ -1,0 +1,22 @@
+import { HeartHandshake, ShieldCheck, Sparkles, Stethoscope } from 'lucide-react';
+import { PageMeta, Breadcrumb } from '../components/Layout';
+import { PageIntro, CTASection, CheckList } from '../components/UI';
+
+const values = [
+  { icon: HeartHandshake, title: 'Listen first', text: 'Your questions, priorities and concerns should shape the conversation.' },
+  { icon: ShieldCheck, title: 'Explain clearly', text: 'Understand findings, options, limitations and costs before making a decision.' },
+  { icon: Sparkles, title: 'Plan thoughtfully', text: 'Dental recommendations should be based on an individual clinical assessment.' }
+];
+
+export default function About() {
+  return <>
+    <PageMeta title="About the clinic" description="Learn about the clinic’s approach to patient-focused dental care, communication and treatment planning." />
+    <PageIntro eyebrow="ABOUT THE CLINIC" title="A little more care. A lot more clarity." description="We believe a good dental visit begins with listening. Our aim is to make each step easier to understand, from your first question to a considered care plan." image="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85" imageAlt="Illustrative modern dental clinic interior" />
+    <div className="container"><Breadcrumb current="About us" /></div>
+    <section className="section"><div className="container story-grid"><div><span className="eyebrow">OUR STORY</span><h2>Dental care that puts the conversation first.</h2><p className="large-copy">Every patient arrives with a different story, a different concern and a different idea of what a good outcome means.</p><p>This clinic’s story, founding year and team history should be added here using verified information supplied by the clinic. Until then, this page introduces the care philosophy behind the website rather than making claims about the clinic’s history.</p><p>Our aim is to help patients feel informed and respected, with time to understand the options available to them.</p></div><div className="story-image"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1000&q=85" alt="Illustrative dental professional in a clinical environment" loading="lazy" /><div className="story-image-note"><strong>Care with understanding</strong><span>Clear conversations at every step</span></div></div></div></section>
+    <section className="section values-section"><div className="container"><div className="section-heading center"><span className="eyebrow">WHAT MATTERS TO US</span><h2>Principles behind every patient conversation</h2><p>These are service principles for the clinic to review and adopt before publishing.</p></div><div className="values-grid">{values.map(({ icon: Icon, title, text }) => <article className="value-card" key={title}><span className="value-icon"><Icon size={22} /></span><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
+    <section className="section facilities-section"><div className="container facilities-grid"><div className="facilities-image"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1100&q=85" alt="Illustrative dental instruments and equipment" loading="lazy" /><small>Illustrative image — replace with a photograph of the clinic’s own facilities.</small></div><div><span className="eyebrow">THE CLINIC ENVIRONMENT</span><h2>A comfortable setting, supported by good clinical practice.</h2><p>Before launch, add accurate information about the clinic’s facilities, equipment, accessibility and sterilisation procedures. Do not claim a certification or standard unless it is documented.</p><CheckList items={['Add details of the actual treatment rooms and facilities', 'Describe verified cleaning and instrument sterilisation protocols', 'List equipment and technology that is genuinely in use', 'Include accessibility information and patient guidance']} /></div></div></section>
+    <section className="section mission-section"><div className="container mission-inner"><div className="mission-symbol"><Stethoscope size={28} /></div><span className="eyebrow light">OUR COMMITMENT</span><h2>Help patients make informed decisions about their oral health.</h2><p>Our mission and vision statements can be finalised with the clinic owner and clinical team so they accurately reflect the practice.</p></div></section>
+    <CTASection title="Come in with questions. Leave with a clearer next step." />
+  </>;
+}
